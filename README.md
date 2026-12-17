@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:0a2540&height=230&section=header&text=Reskala&fontSize=86&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=RECIPE%20SCALING%20FOR%20CHEFS%20%26%20BARISTAS&descSize=19&descAlignY=63&descColor=79c0ff" alt="Reskala — Recipe Scaling for Chefs & Baristas" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:0a2540&height=230&section=header&text=Reskala&fontSize=86&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=RECIPE%20SCALING%20FOR%20CHEFS%20%26%20BARISTAS&descSize=19&descAlignY=63&descColor=79c0ff&cache=20261217" alt="Reskala — Recipe Scaling for Chefs &amp; Baristas" width="100%" />
 
   <p>
     <strong>Your recipe cards. Any batch size. One clean workspace.</strong><br />
     <sub>Native recipe scaling, preparation steps and local backups for iPhone.</sub>
   </p>
 
-  <a href="#obt-status"><img src="https://img.shields.io/badge/STATUS-OBT-0d1117?style=for-the-badge&labelColor=161b22&color=C4693B" alt="Status — OBT" /></a>
-  <img src="https://img.shields.io/badge/VERSION-0.1.1%2B2.debug-0d1117?style=for-the-badge&logo=apple&logoColor=79c0ff&labelColor=161b22&color=0a2540" alt="Version 0.1.1+2.debug" />
+  <a href="#obt-status"><img src="https://img.shields.io/badge/RELEASE-OBT-0d1117?style=for-the-badge&labelColor=161b22&color=0a2540" alt="Open Beta Testing" /></a>
   <img src="https://img.shields.io/badge/PLATFORM-iOS%2016%2B-0d1117?style=for-the-badge&logo=apple&logoColor=79c0ff&labelColor=161b22" alt="iOS 16+" />
+  <img src="https://img.shields.io/badge/ARCH-arm64-0d1117?style=for-the-badge&labelColor=161b22&color=0a2540" alt="arm64" />
 
   <br /><br />
 
@@ -25,7 +25,7 @@
 
 ## OBT status
 
-**Reskala is currently in OBT — Open Beta Testing.** This is an early public testing version: **bugs, rough edges and breaking changes may be present**. Keep a JSON backup before installing a new build or importing data.
+**Reskala 0.1.1+2.debug is currently in OBT — Open Beta Testing.** This is an early public testing version: **bugs, rough edges and breaking changes may be present**. Keep a JSON backup before installing a new build or importing data.
 
 ## Meet Reskala
 
@@ -166,11 +166,11 @@ Reskala has no third-party runtime dependencies.
 <div align="center">
   <p>
     <strong>ASTRO RnD</strong><br />
-    <sub>Designed by <a href="https://github.com/wallh4ck">wallh4ck</a> · Feedback & contact: <a href="https://t.me/aimskype">@aimskype</a></sub>
+    <sub>Designed by <a href="https://github.com/wallh4ck">wallh4ck</a> · Feedback &amp; contact: <a href="https://t.me/aimskype">@aimskype</a></sub>
   </p>
   <a href="#getting-started"><strong>Get started with Reskala</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wallh4ck/Reskala/issues/new"><strong>Report an issue</strong></a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a2540,100:0d1117&height=80&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a2540,100:0d1117&height=80&section=footer&cache=20261217" alt="" width="100%" />
