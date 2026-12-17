@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F5F1EA,100:C9DCCB&height=230&section=header&text=Reskala&fontSize=86&fontColor=2B2622&animation=fadeIn&fontAlignY=40&desc=RECIPE%20SCALING%20FOR%20CHEFS%20%26%20BARISTAS&descSize=19&descAlignY=63&descColor=C4693B" alt="Reskala — Recipe Scaling for Chefs & Baristas" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:0a2540&height=230&section=header&text=Reskala&fontSize=86&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=RECIPE%20SCALING%20FOR%20CHEFS%20%26%20BARISTAS&descSize=19&descAlignY=63&descColor=79c0ff" alt="Reskala — Recipe Scaling for Chefs & Baristas" width="100%" />
 
   <p>
     <strong>Your recipe cards. Any batch size. One clean workspace.</strong><br />
@@ -156,4 +156,4 @@ No accounts. No cloud synchronization. No pricing or food-cost calculations. No 
   </p>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:C9DCCB,100:F5F1EA&height=80&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a2540,100:0d1117&height=80&section=footer" alt="" width="100%" />
