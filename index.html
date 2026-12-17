@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F1EA">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Reskala">
+  <meta name="description" content="Локальные техкарты кофейни с пересчётом выхода и ингредиентов.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Reskala — Техкарты</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button id="back-button" class="icon-button" type="button" aria-label="Назад" hidden></button>
+      <span class="wordmark">Reskala</span>
+      <button id="data-button" class="icon-button" type="button" aria-label="Бэкап"></button>
+    </header>
+    <div id="sync-status" class="sync-status" role="status" aria-live="polite" hidden></div>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <main id="view"></main>
+    <footer>ASTRO RnD · Данные хранятся только на этом устройстве</footer>
+  </div>
+  <input id="file-input" type="file" accept=".json,application/json" hidden>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

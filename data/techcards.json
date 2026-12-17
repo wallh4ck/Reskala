@@ -1,0 +1,435 @@
+{
+  "exportedAt": "2026-01-01T00:00:00Z",
+  "schemaVersion": 2,
+  "techCards": [
+    {
+      "id": "a5fddc64-8724-526a-8451-caae2f570c85",
+      "name": "Латте буэно",
+      "category": "Кофе",
+      "yieldMode": "portions",
+      "baseYield": 1,
+      "outputWeight": 280,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "3dfea2e8-3f98-5b5a-9430-3a5adac9f4e5",
+          "name": "Эспрессо",
+          "amount": 1,
+          "unit": "pieces",
+          "sortOrder": 0
+        },
+        {
+          "id": "ea5041cb-6d8c-5e8a-a76b-1446a1f612a5",
+          "name": "Молоко",
+          "amount": 180,
+          "unit": "milliliters",
+          "sortOrder": 1
+        },
+        {
+          "id": "a491e049-e657-5096-ad1e-8f71a41637cd",
+          "name": "Сироп",
+          "amount": 15,
+          "unit": "grams",
+          "sortOrder": 2
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "2dd0b3f4-b864-5e50-b735-3edcf86c3064",
+          "text": "Разогрейте молоко и взбейте до мелкодисперсной пены.",
+          "sortOrder": 0
+        },
+        {
+          "id": "7b9c1ff7-cde3-50ff-a4f9-e1a691b333a3",
+          "text": "Соедините сироп и эспрессо в стакане.",
+          "sortOrder": 1
+        },
+        {
+          "id": "62630824-ed0e-59cd-937d-771164f4c71e",
+          "text": "Влейте молоко.",
+          "sortOrder": 2
+        }
+      ]
+    },
+    {
+      "id": "bfb82d1d-1eea-5aff-8080-7c5fddc18d09",
+      "name": "Капучино",
+      "category": "Кофе",
+      "yieldMode": "portions",
+      "baseYield": 1,
+      "outputWeight": 180,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "00618411-dd12-5962-a1c5-8f95ffd17eec",
+          "name": "Эспрессо",
+          "amount": 1,
+          "unit": "pieces",
+          "sortOrder": 0
+        },
+        {
+          "id": "3a7689f1-4fa1-5bd6-a140-9326b559cc45",
+          "name": "Молоко",
+          "amount": 150,
+          "unit": "milliliters",
+          "sortOrder": 1
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "df9244a1-00ce-5bf2-94e8-e4bcb5272cbe",
+          "text": "Приготовьте эспрессо.",
+          "sortOrder": 0
+        },
+        {
+          "id": "fed9d013-6277-5971-bde8-ae8d59c6801a",
+          "text": "Взбейте молоко и влейте в чашку.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "62cd3f5e-b1d7-559d-82c1-021ce4772ef4",
+      "name": "Чай облепиховый",
+      "category": "Чай",
+      "yieldMode": "portions",
+      "baseYield": 1,
+      "outputWeight": 400,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "3a334ab7-f25c-5745-998c-1a273b87b455",
+          "name": "Облепиха",
+          "amount": 80,
+          "unit": "grams",
+          "sortOrder": 0
+        },
+        {
+          "id": "8a3609f6-c439-5ff9-985e-724dc72aa1b1",
+          "name": "Вода",
+          "amount": 350,
+          "unit": "milliliters",
+          "sortOrder": 1
+        },
+        {
+          "id": "b30c893b-5e1e-5d3b-9fb7-7e667fa5e101",
+          "name": "Сахар",
+          "amount": 25,
+          "unit": "grams",
+          "sortOrder": 2
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "0707e66e-3d47-569d-a7c4-ad6c93d2bdb6",
+          "text": "Разомните облепиху с сахаром.",
+          "sortOrder": 0
+        },
+        {
+          "id": "ff2dba3e-71a7-54a2-8559-348a1941da59",
+          "text": "Добавьте горячую воду и перемешайте.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "d4ccfe58-047d-5805-aaf3-1ca4782abc62",
+      "name": "Чай жасминовый",
+      "category": "Чай",
+      "yieldMode": "portions",
+      "baseYield": 1,
+      "outputWeight": 500,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "245bb21b-89f7-54e0-81b8-1fba7bfa4764",
+          "name": "Чай жасминовый",
+          "amount": 6,
+          "unit": "grams",
+          "sortOrder": 0
+        },
+        {
+          "id": "c75ba865-02fb-551e-85be-3b257811d3d2",
+          "name": "Вода",
+          "amount": 500,
+          "unit": "milliliters",
+          "sortOrder": 1
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "096f7e71-e481-57e3-bf14-78690d9eda9a",
+          "text": "Заварите чай водой 85 °C.",
+          "sortOrder": 0
+        },
+        {
+          "id": "20fe1c00-748d-51f9-9433-9b978c482d48",
+          "text": "Настаивайте 4 минуты и процедите.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "6069cb46-e20c-5ab4-8880-33d7fd580989",
+      "name": "Сырники",
+      "category": "Кухня",
+      "yieldMode": "portions",
+      "baseYield": 3,
+      "outputWeight": 360,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "a75157e0-5362-5ba3-a256-6e003d0022cb",
+          "name": "Творог",
+          "amount": 300,
+          "unit": "grams",
+          "sortOrder": 0
+        },
+        {
+          "id": "846c4659-f12f-5698-8321-54e5f6f18350",
+          "name": "Яйцо",
+          "amount": 1,
+          "unit": "pieces",
+          "sortOrder": 1
+        },
+        {
+          "id": "cbf79cf3-5169-55df-925a-01ceed00d412",
+          "name": "Мука",
+          "amount": 45,
+          "unit": "grams",
+          "sortOrder": 2
+        },
+        {
+          "id": "70393172-7664-513e-ae2a-ebf97390d1e8",
+          "name": "Сахар",
+          "amount": 30,
+          "unit": "grams",
+          "sortOrder": 3
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "fcd8bc70-9f9f-52cf-aae6-6317d91a384f",
+          "text": "Смешайте ингредиенты до однородности.",
+          "sortOrder": 0
+        },
+        {
+          "id": "f0b467c0-e7e1-5c99-91c4-ad5ccc561d12",
+          "text": "Сформируйте сырники и обжарьте с двух сторон.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "0ca7d6a5-db6a-5709-8928-99e0a2be978e",
+      "name": "Гранола",
+      "category": "Кухня",
+      "yieldMode": "grams",
+      "baseYield": 500,
+      "outputWeight": 480,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "57e7cfb1-6ef2-5e6a-a6d9-002a5bbeb4c6",
+          "name": "Овсяные хлопья",
+          "amount": 350,
+          "unit": "grams",
+          "sortOrder": 0
+        },
+        {
+          "id": "0710539c-8349-503c-a374-1c387ba5f927",
+          "name": "Мёд",
+          "amount": 100,
+          "unit": "grams",
+          "sortOrder": 1
+        },
+        {
+          "id": "9f06df9c-8d89-546c-96cf-a78cd3b42976",
+          "name": "Миндаль",
+          "amount": 80,
+          "unit": "grams",
+          "sortOrder": 2
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "e085943e-5dbc-5ca2-9963-73085f86012c",
+          "text": "Смешайте хлопья, мёд и миндаль.",
+          "sortOrder": 0
+        },
+        {
+          "id": "cbfd6d5b-4264-53f7-8784-582e1ddb7c17",
+          "text": "Запекайте при 150 °C до золотистого цвета.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "2927d05b-10d7-5529-9dfe-2c8c2574bf64",
+      "name": "Лимонад цитрусовый",
+      "category": "Бар",
+      "yieldMode": "portions",
+      "baseYield": 1,
+      "outputWeight": 450,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "7a396157-186c-5168-9202-4729170cd93f",
+          "name": "Лимонный сок",
+          "amount": 40,
+          "unit": "milliliters",
+          "sortOrder": 0
+        },
+        {
+          "id": "c3e177e0-2761-5eb1-a2dc-996ee7590534",
+          "name": "Сироп",
+          "amount": 35,
+          "unit": "grams",
+          "sortOrder": 1
+        },
+        {
+          "id": "e24b4bcd-22c8-5dac-8a15-808c08f7c54d",
+          "name": "Вода газированная",
+          "amount": 300,
+          "unit": "milliliters",
+          "sortOrder": 2
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "f145df72-a34f-5429-956b-4a5a3e316802",
+          "text": "Соедините сок и сироп в стакане со льдом.",
+          "sortOrder": 0
+        },
+        {
+          "id": "59451e52-9372-5620-ad0b-54959a1753b4",
+          "text": "Добавьте газированную воду и перемешайте.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "e87b4209-4b77-5111-b264-f41c8e7f1366",
+      "name": "Берри мул",
+      "category": "Бар",
+      "yieldMode": "portions",
+      "baseYield": 1,
+      "outputWeight": 350,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "f0f809f7-aa45-53d1-9284-ee3b4c52247b",
+          "name": "Ягодное пюре",
+          "amount": 50,
+          "unit": "grams",
+          "sortOrder": 0
+        },
+        {
+          "id": "1c337745-b0b6-568a-b9a4-146478b29540",
+          "name": "Лаймовый сок",
+          "amount": 20,
+          "unit": "milliliters",
+          "sortOrder": 1
+        },
+        {
+          "id": "4a97531a-d957-523b-9e4e-4a731f7e5cd4",
+          "name": "Имбирный лимонад",
+          "amount": 200,
+          "unit": "milliliters",
+          "sortOrder": 2
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "14cef257-b72e-50b0-abe7-9238b3869ade",
+          "text": "Смешайте пюре и сок в шейкере.",
+          "sortOrder": 0
+        },
+        {
+          "id": "65d40d82-c16d-5975-940b-b9ec027f3e97",
+          "text": "Перелейте в стакан и добавьте имбирный лимонад.",
+          "sortOrder": 1
+        }
+      ]
+    },
+    {
+      "id": "d6bf6f3f-d455-5fb4-9e21-ce1af4be6f8b",
+      "name": "Сироп",
+      "category": "Заготовки",
+      "yieldMode": "grams",
+      "baseYield": 402,
+      "outputWeight": 600,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "afa39719-4dd2-503a-aee5-af4fe8709d9f",
+          "name": "Вода",
+          "amount": 306,
+          "unit": "milliliters",
+          "sortOrder": 0
+        },
+        {
+          "id": "b1b5f326-a812-5ed8-82f1-373d0f265fee",
+          "name": "Сахар",
+          "amount": 300,
+          "unit": "grams",
+          "sortOrder": 1
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "a0177ac2-01b7-5343-99f3-db54ef195b24",
+          "text": "Соедините воду и сахар в сотейнике.",
+          "sortOrder": 0
+        },
+        {
+          "id": "c48c2560-9f92-5a44-8c7d-8b1f2c870679",
+          "text": "Нагревайте, помешивая, до полного растворения сахара.",
+          "sortOrder": 1
+        },
+        {
+          "id": "468df45a-5909-579b-be9f-7e75abc3c836",
+          "text": "Охладите и перелейте в ёмкость.",
+          "sortOrder": 2
+        }
+      ]
+    },
+    {
+      "id": "e94a74aa-a374-5988-9d6f-5f3870237e8f",
+      "name": "Ганаш шоколадный",
+      "category": "Заготовки",
+      "yieldMode": "grams",
+      "baseYield": 500,
+      "outputWeight": 500,
+      "modifiedAt": "2026-01-01T00:00:00Z",
+      "ingredients": [
+        {
+          "id": "ec0035b8-9b19-5232-91f0-e8363252db5f",
+          "name": "Шоколад тёмный",
+          "amount": 250,
+          "unit": "grams",
+          "sortOrder": 0
+        },
+        {
+          "id": "4a218701-cce1-5239-8171-500197d8c310",
+          "name": "Сливки",
+          "amount": 250,
+          "unit": "milliliters",
+          "sortOrder": 1
+        }
+      ],
+      "preparationSteps": [
+        {
+          "id": "402a20bc-00b5-5dee-854f-3513d63bafee",
+          "text": "Нагрейте сливки, не доводя до кипения.",
+          "sortOrder": 0
+        },
+        {
+          "id": "3569b6a3-05c4-5de2-9ee8-f4eb981db674",
+          "text": "Влейте в шоколад и перемешайте до гладкости.",
+          "sortOrder": 1
+        }
+      ]
+    }
+  ]
+}
