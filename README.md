@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:0a2540&height=230&section=header&text=Reskala&fontSize=86&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=RECIPE%20SCALING%20FOR%20CHEFS%20%26%20BARISTAS&descSize=19&descAlignY=63&descColor=79c0ff&cache=20261217" alt="Reskala — Recipe Scaling for Chefs &amp; Baristas" width="100%" />
+  <img src=".github/assets/reskala-header.svg" alt="Reskala — Recipe Scaling for Chefs &amp; Baristas" width="100%" />
 
   <p>
     <strong>Your recipe cards. Any batch size. One clean workspace.</strong><br />
@@ -173,4 +173,4 @@ Reskala has no third-party runtime dependencies.
   <a href="https://github.com/wallh4ck/Reskala/issues/new"><strong>Report an issue</strong></a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0a2540,100:0d1117&height=80&section=footer&cache=20261217" alt="" width="100%" />
+<img src=".github/assets/reskala-footer.svg" alt="" width="100%" />
