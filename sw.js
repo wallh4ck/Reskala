@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "reskala-static-v1";
+const CACHE_NAME = "reskala-static-v2";
 const STATIC_ASSETS = [
   "./",
   "./index.html",

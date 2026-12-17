@@ -126,7 +126,7 @@ function folderIcon(large = false) {
 function renderHome() {
   configureHeader(null, true);
   document.title = "Reskala — Техкарты";
-  view.replaceChildren();
+  view.textContent = "";
 
   if (state.cards.length === 0) {
     const page = element("section", "page empty-state");
@@ -179,7 +179,7 @@ function matchingCards(category, query) {
 function renderCategory(category) {
   configureHeader("#", true);
   document.title = `${category} — Reskala`;
-  view.replaceChildren();
+  view.textContent = "";
   const page = element("section", "page");
   page.append(element("h1", "page-heading", category));
 
@@ -194,7 +194,7 @@ function renderCategory(category) {
 
   function updateResults() {
     const cards = matchingCards(category, search.value);
-    results.replaceChildren();
+    results.textContent = "";
     if (cards.length === 0) {
       const empty = element("div", "empty-state");
       empty.append(element("h2", "", search.value.trim() ? "Ничего не найдено" : "В папке пока пусто"));
@@ -227,7 +227,7 @@ function renderCategory(category) {
 function renderDetail(card) {
   configureHeader(`#/category/${encodeURIComponent(card.category)}`, true);
   document.title = `${card.name} — Reskala`;
-  view.replaceChildren();
+  view.textContent = "";
   const desiredYield = state.yields[card.id] ?? card.baseYield;
   state.yields[card.id] = desiredYield;
   const page = element("section", "page");
@@ -380,7 +380,7 @@ function renderDetail(card) {
 function renderData() {
   configureHeader("#", false);
   document.title = "Бэкап — Reskala";
-  view.replaceChildren();
+  view.textContent = "";
   const page = element("section", "page");
   page.append(element("h1", "page-heading", "Бэкап"));
 
