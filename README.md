@@ -23,7 +23,7 @@ On iPhone, open the Pages URL in Safari and choose **Share → Add to Home Scree
 
 ## Update the shared recipe database
 
-The application automatically downloads [`data/techcards.json`](data/techcards.json) at startup. The checked-in file currently contains **mock data only**: two recipes in each of the five categories.
+The application automatically downloads [`data/techcards.json`](data/techcards.json) at startup. The checked-in file contains the shared recipe database exported from the iOS app.
 
 To publish real recipes:
 
