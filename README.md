@@ -31,6 +31,8 @@
 
 **Reskala** is a lightweight iOS app for chefs and baristas who need recipe cards without the overhead of a restaurant management system. Store ingredients, scale prep recipes from any side and keep the entire workflow on your device.
 
+**Using a browser?** [Open Reskala Web](https://wallh4ck.github.io/Reskala/) — the installable PWA with schema v2 recipe cards, scaling, search and offline access. Its source is on the [`gh-pages` branch](https://github.com/wallh4ck/Reskala/tree/gh-pages).
+
 <div align="center">
   <img src="https://files.catbox.moe/61871n.png" alt="Reskala — recipe library, flexible scaling and preparation steps" width="100%" />
 </div>
